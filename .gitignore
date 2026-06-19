@@ -1,0 +1,14 @@
+.env
+.DS_Store
+.hermes/
+.pycache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+pic/
+log/
+runs/
+*.log
+
